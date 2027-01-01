@@ -31,6 +31,7 @@ This repository contains my submissions for the Hire Wings Cybersecurity Practic
 
 ## Repository Structure
 
+```text
 hire-wings-cybersecurity-practical-assessment/
 │
 ├── README.md
@@ -47,16 +48,23 @@ hire-wings-cybersecurity-practical-assessment/
 │   ├── wazuh-custom-rules.xml
 │   ├── gemini-analysis.md
 │   ├── evidence/
+│   │   ├── whoami-alert.png
+│   │   └── systeminfo-alert.png
 │   └── Part-2-Recording.mp4
 │
 ├── Part-3-Broken-Access-Control/
 │   ├── README.md
 │   ├── evidence/
+│   │   ├── original-request.png
+│   │   └── modified-request.png
 │   └── Part-3-Recording.mp4
 │
 └── Part-4-Access-Review-Email/
     ├── README.md
     └── Part-4-Recording.mp4
+```
+
+```
 
 ## Tools and Technologies
 
