@@ -16,14 +16,14 @@ This repository contains my submissions for the Hire Wings Cybersecurity Practic
 - Created custom detection rules for Windows process execution events.
 - Monitored `whoami.exe` and `systeminfo.exe` executions.
 - Mapped the detections to relevant MITRE ATT&CK techniques.
-- Reviewed generated alerts, investigated the activity, and documented the findings and limitations of automated analysis.
+- Reviewed generated alerts, investigated the activity, and recorded the findings and limitations of automated analysis.
 
 ### Part 3 – Broken Access Control (IDOR)
 - Tested OWASP Juice Shop in a local environment.
 - Identified an Insecure Direct Object Reference (IDOR) vulnerability in the basket API.
 - Modified a basket ID in an API request to test access to another user's data.
 - Verified that the application returned an HTTP 200 response.
-- Documented the vulnerability, evidence, root cause, and recommended server-side authorization fix.
+- Recorded the vulnerability, evidence and recommended server-side authorization fix.
 
 ### Part 4 – Access Review Communication
 - Prepared a professional reminder email for a pending access review.
