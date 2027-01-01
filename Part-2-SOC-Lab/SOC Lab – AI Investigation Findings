@@ -1,0 +1,17 @@
+1. whoami.exe
+AI finding: Flagged the activity as potentially suspicious user discovery (MITRE T1033).
+My verification: Checked the Wazuh alert and Sysmon logs. Confirmed that I manually executed the command.
+Final decision: Benign activity performed during testing.
+
+2. systeminfo.exe
+AI finding: Flagged the activity as potential system information discovery (MITRE T1082).
+My verification: Checked the Wazuh alert and Sysmon logs. Confirmed that I manually executed the command.
+Final decision: Benign activity performed during testing.
+
+AI Limitations
+Gemini claimed a file hash belonged to an authentic Microsoft binary without independent verification.
+It could not determine user intent from the alert alone.
+PowerShell execution was treated as a suspicious indicator without sufficient context.
+
+Conclusion
+Both alerts were successfully detected by Wazuh and analysed by Gemini. After manually verifying the activity, I confirmed that both were authorized test executions.
