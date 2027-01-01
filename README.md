@@ -75,7 +75,7 @@ hire-wings-cybersecurity-practical-assessment/
 - MITRE ATT&CK
 - OWASP Juice Shop
 - REST APIs
-- SQLite / CSV
+- CSV
 
 ## Scope and Disclaimer
 
