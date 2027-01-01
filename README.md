@@ -38,30 +38,31 @@ hire-wings-cybersecurity-practical-assessment/
 ├── AI_DISCLOSURE.md
 │
 ├── Part-1-Login-Log-Analysis/
-│   ├── login_logs.csv
-│   ├── login_analysis.py
+│   ├── analyze_log.py
 │   ├── incident_response.md
-│   └── Part-1-Recording.mp4
+│   ├── login_logs.csv
+│   └── output.png
 │
 ├── Part-2-SOC-Lab/
 │   ├── README.md
-│   ├── wazuh-custom-rules.xml
-│   ├── gemini-analysis.md
-│   ├── evidence/
-│   │   ├── whoami-alert.png
-│   │   └── systeminfo-alert.png
-│   └── Part-2-Recording.mp4
+│   ├── SOC Lab – AI Investigation Findings
+│   ├── systeminfo_custom_rule_100011.png
+│   ├── systeminfo_gemini_analysis.png
+│   ├── whoami_custom_rule_100010.png
+│   ├── whoami_gemini_analysis.png
+│   └── windows_endpoint.png
 │
 ├── Part-3-Broken-Access-Control/
+│   ├── Account_1_Empty_basket.png
+│   ├── Account_1_basket_added_Apple_Pomace.png
 │   ├── README.md
-│   ├── evidence/
-│   │   ├── original-request.png
-│   │   └── modified-request.png
-│   └── Part-3-Recording.mp4
+│   ├── how-would-i-fix
+│   ├── request&response_before_modification.png
+│   └── response_after_modifying_the_basket_id.png
 │
 └── Part-4-Access-Review-Email/
     ├── README.md
-    └── Part-4-Recording.mp4
+    └── email draft
 ```
 
 ```
