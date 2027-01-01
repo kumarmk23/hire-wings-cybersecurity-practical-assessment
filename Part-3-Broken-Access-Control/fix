@@ -1,0 +1,2 @@
+- Verify basket ownership on the server before allowing access.
+- Deny access with a 403 Forbidden response if the basket belongs to another user.
